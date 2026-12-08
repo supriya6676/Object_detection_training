@@ -1,0 +1,344 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "person_1_1796734083954.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 2,
+      "file_name": "person_2_1796734111570.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "file_name": "person_3_1796734141680.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "file_name": "pen_4_1796734208996.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 5,
+      "file_name": "pen_5_1796734257571.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 6,
+      "file_name": "bottle_6_1796734328323.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 7,
+      "file_name": "bottle_7_1796734363347.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 8,
+      "file_name": "marker_8_1796734405063.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 9,
+      "file_name": "marker_9_1796734437282.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 10,
+      "file_name": "phone_10_1796734486766.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 11,
+      "file_name": "phone_11_1796734524960.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 12,
+      "file_name": "phone_12_1796734558660.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 13,
+      "file_name": "duster_13_1796734650757.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 14,
+      "file_name": "duster_14_1796734675400.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 15,
+      "file_name": "books_15_1796734749328.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 16,
+      "file_name": "books_16_1796734775281.jpg",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        800,
+        398,
+        521,
+        331
+      ],
+      "area": 172451,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        433,
+        368,
+        477,
+        695
+      ],
+      "area": 331515,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        535,
+        262,
+        714,
+        571
+      ],
+      "area": 407694,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        1270,
+        214,
+        253,
+        711
+      ],
+      "area": 179883,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        93,
+        309,
+        812,
+        227
+      ],
+      "area": 184324,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 3,
+      "bbox": [
+        202,
+        403,
+        436,
+        671
+      ],
+      "area": 292556,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 3,
+      "bbox": [
+        229,
+        37,
+        543,
+        903
+      ],
+      "area": 490329,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 4,
+      "bbox": [
+        905,
+        196,
+        605,
+        691
+      ],
+      "area": 418055,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 4,
+      "bbox": [
+        701,
+        231,
+        663,
+        402
+      ],
+      "area": 266526,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 5,
+      "bbox": [
+        519,
+        122,
+        808,
+        854
+      ],
+      "area": 690032,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 5,
+      "bbox": [
+        500,
+        182,
+        526,
+        897
+      ],
+      "area": 471822,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 5,
+      "bbox": [
+        658,
+        452,
+        441,
+        478
+      ],
+      "area": 210798,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 6,
+      "bbox": [
+        201,
+        309,
+        1478,
+        519
+      ],
+      "area": 767082,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 6,
+      "bbox": [
+        335,
+        165,
+        648,
+        908
+      ],
+      "area": 588384,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 7,
+      "bbox": [
+        1035,
+        431,
+        839,
+        561
+      ],
+      "area": 470679,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 7,
+      "bbox": [
+        111,
+        111,
+        1102,
+        849
+      ],
+      "area": 935598,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "background"
+    },
+    {
+      "id": 1,
+      "name": "person"
+    },
+    {
+      "id": 2,
+      "name": "pen"
+    },
+    {
+      "id": 3,
+      "name": "bottle"
+    },
+    {
+      "id": 4,
+      "name": "marker"
+    },
+    {
+      "id": 5,
+      "name": "phone"
+    },
+    {
+      "id": 6,
+      "name": "duster"
+    },
+    {
+      "id": 7,
+      "name": "books"
+    }
+  ]
+}
